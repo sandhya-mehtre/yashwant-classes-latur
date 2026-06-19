@@ -1,0 +1,101 @@
+import type { Course } from '@/types/course';
+
+export const courses: Course[] = [
+  {
+    id: 'neet',
+    title: 'NEET',
+    subtitle: 'Medical Entrance Preparation',
+    description:
+      'Comprehensive NEET preparation with expert faculty covering Physics, Chemistry, and Biology. Our structured programme ensures students master every concept from NCERT to advanced problem-solving.',
+    duration: '1 Year / 2 Year',
+    eligibility: 'Class 11th & 12th (PCB)',
+    features: [
+      'Daily practice problems & mock tests',
+      'NCERT-focused Biology sessions',
+      'Expert Physics & Chemistry faculty',
+      'All-India test series',
+      'Doubt-clearing sessions',
+      'Performance analytics dashboard',
+    ],
+    icon: '🩺',
+    color: 'blue',
+    popular: true,
+  },
+  {
+    id: 'jee',
+    title: 'JEE',
+    subtitle: 'Engineering Entrance Preparation',
+    description:
+      'Targeted JEE Mains & Advanced preparation with rigorous problem-solving practice, concept clarity sessions, and regular full-length mock tests to build exam temperament.',
+    duration: '1 Year / 2 Year',
+    eligibility: 'Class 11th & 12th (PCM)',
+    features: [
+      'JEE Mains + Advanced coverage',
+      'Advanced Mathematics sessions',
+      'Chapter-wise test series',
+      'IIT alumni mentors',
+      'Regular parent-teacher meetings',
+      'Online study material access',
+    ],
+    icon: '⚙️',
+    color: 'orange',
+    popular: true,
+  },
+  {
+    id: 'cet',
+    title: 'MHT-CET',
+    subtitle: 'Maharashtra Common Entrance Test',
+    description:
+      'Dedicated MHT-CET coaching aligned with the Maharashtra State Board syllabus. Special focus on PCM/PCB topics as per the latest CET pattern with ample mock test practice.',
+    duration: '1 Year',
+    eligibility: 'Class 12th (PCM / PCB)',
+    features: [
+      'State board syllabus aligned',
+      'CET-specific test papers',
+      'Maharashtra toppers faculty',
+      'Scholarship guidance',
+      'Speed & accuracy training',
+      'Previous year paper analysis',
+    ],
+    icon: '📐',
+    color: 'green',
+  },
+  {
+    id: 'foundation',
+    title: 'Foundation',
+    subtitle: 'Class 8th, 9th & 10th',
+    description:
+      'Early foundation programme designed to build conceptual clarity in Science and Mathematics from the ground up — making students exam-ready for Class 10 boards and competitive exams.',
+    duration: '1 Year',
+    eligibility: 'Class 8th, 9th & 10th Students',
+    features: [
+      'SSC board + competitive base',
+      'Science & Maths mastery',
+      'Scholarship exam preparation',
+      'Career guidance counselling',
+      'Weekly assessments',
+      'Parent progress reports',
+    ],
+    icon: '🏛️',
+    color: 'purple',
+  },
+  {
+    id: 'board-prep',
+    title: '8th – 10th Boards',
+    subtitle: 'SSC & CBSE Board Excellence',
+    description:
+      'Intensive board-exam preparation for Class 8–10 students. Systematic subject-wise coverage, concept revision, and practice papers to achieve top scores in SSC/CBSE examinations.',
+    duration: '6 Months / 1 Year',
+    eligibility: 'Class 8th, 9th & 10th',
+    features: [
+      'Complete syllabus coverage',
+      'Chapter summary notes',
+      'Board pattern practice papers',
+      'Subject-wise expert teachers',
+      'Exam strategy workshops',
+      'Online revision resources',
+    ],
+    icon: '📚',
+    color: 'red',
+  },
+];
